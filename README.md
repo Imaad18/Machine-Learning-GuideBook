@@ -1,3 +1,6 @@
+<img width="3168" height="1344" alt="Gemini_Generated_Image_6yfgll6yfgll6yfg" src="https://github.com/user-attachments/assets/b918b421-f959-4c20-bc62-8389a87cc294" />
+
+
 # Machine Learning GuideBook 📘
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YurCUGv1kRJT_GFwlggVxAhziww3mLTP)
